@@ -1,4 +1,4 @@
-# Welcome to the glstereo wiki!
+# Welcome to the GLStereo Wiki!
 
 ## Below is a basic example to get started with:
 
