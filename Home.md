@@ -16,7 +16,7 @@
 
 ### Setting the ModelView matrix
 
-    float centerz = 0.0f, centerz = 0.0f, theta = 0.0f;
+    float centerx = 0.0f, centerz = 0.0f, theta = 0.0f;
     float c = cosf(theta), s = sinf(theta);
     sv->modelview[0] = c;
     sv->modelview[1] = 0.0f;
