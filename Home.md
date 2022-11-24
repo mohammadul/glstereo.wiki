@@ -2,7 +2,7 @@
 
 ## Below is a basic example to get started with:
 
-### Setting window size
+### Setting the window size
 
     int SCREEN_WIDTH = 640;
     int SCREEN_HEIGHT = 480;
