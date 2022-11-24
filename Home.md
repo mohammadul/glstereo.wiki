@@ -10,7 +10,8 @@
 
 ### Creating a GLStereoview structure
 
-    GLSTEREOVIEW sv = glstereo_new(0.05f, 2.5f, 45.0f, 0.05f, 10.0f, float(SCREEN_WIDTH)/float(SCREEN_HEIGHT), GLSTEREO_RED_CYAN);
+    GLSTEREOVIEW sv = glstereo_new(0.05f, 2.5f, 45.0f, 0.05f, 10.0f, 
+            float(SCREEN_WIDTH)/float(SCREEN_HEIGHT), GLSTEREO_RED_CYAN);
 
 
 ### Setting the ModelView matrix
